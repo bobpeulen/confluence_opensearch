@@ -17,7 +17,7 @@
 # 1. Create an API Gateway and deployment
 - Create an API Gateway and deployment with PUT/POST. In this example, we use "confluence" and "updatepage" as paths.
 - This example used no authentication, but you might add.
-- 
+  
 # 2. Create Automation rule in Confluence using the API Gateway endpoint
 - Add the API Gateway deployment full path in rule
 
